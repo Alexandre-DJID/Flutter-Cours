@@ -1,0 +1,15 @@
+import 'package:flutter/material.dart';
+
+class JeuPage extends StatelessWidget {
+  const JeuPage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: Container(
+        color: Colors.teal.withValues(alpha: 0.4),
+
+      )
+    );
+  }
+}
